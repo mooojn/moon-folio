@@ -52,12 +52,11 @@ export default function Projects() {
         >
           <div className={styles.headingTop}>
             <div>
-              <p className={styles.sectionLabel}>Portfolio</p>
               <h2 className={styles.sectionTitle}>
-                Selected <span className={styles.titleSpark}>work</span>
+                Projects
               </h2>
               <p className={styles.sectionDesc}>
-                A selection of products and experiences built with care, clarity and respect for the details.
+                Projects I have worked on, with the tools and details behind each one.
               </p>
             </div>
           </div>
@@ -98,10 +97,9 @@ export default function Projects() {
         <section className={styles.otherProjects} aria-labelledby="other-projects-title">
           <div className={styles.otherHeading}>
             <div>
-              <p className={styles.sectionLabel}>More work</p>
               <h3 className={styles.otherTitle} id="other-projects-title">Projects &amp; collaborations</h3>
             </div>
-            <p className={styles.otherIntro}>A few more things I’ve built, explored and learned along the way.</p>
+            <p className={styles.otherIntro}>Other projects and client work.</p>
           </div>
 
           <div className={styles.otherList}>
@@ -116,10 +114,6 @@ export default function Projects() {
                   <div className={styles.builtNote}>
                     <span className={styles.noteLabel}>Built</span>
                     <p>{project.built}</p>
-                  </div>
-                  <div className={styles.learnedNote}>
-                    <span className={styles.noteLabel}>Learned</span>
-                    <ul>{project.learned.map((item) => <li key={item}>{item}</li>)}</ul>
                   </div>
                 </div>
                 <ul className={styles.otherTechs} aria-label="Technologies used">

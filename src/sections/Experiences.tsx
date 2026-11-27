@@ -39,10 +39,9 @@ export default function Experiences() {
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className={styles.sectionLabel}>Career</p>
           <h2 className={styles.sectionTitle}>Experience</h2>
           <p className={styles.sectionDesc}>
-            Product work across desktop, web and machine learning — from early requirements through implementation and delivery.
+            Freelance and internship work across desktop apps, websites and machine learning.
           </p>
         </motion.div>
 

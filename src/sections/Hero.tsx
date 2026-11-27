@@ -30,10 +30,6 @@ export default function Hero() {
         </motion.header>
 
         <div className={styles.stage}>
-          <motion.div className={styles.availability} {...fadeUp(0.12)}>
-            <span className={styles.eyebrowDot} /> Available for select projects
-          </motion.div>
-
           <motion.h1 id="hero-title" className={styles.heroTitle} {...fadeUp(0.2)}>
             I BUILD<br />
             <span className={styles.titleLine}><span className={styles.accent}>DIGITAL</span> THINGS</span>
@@ -41,7 +37,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p className={styles.heroSubtitle} {...fadeUp(0.32)}>
-            Thoughtful product engineering, from the first sketch to the final pixel.
+            I build web apps and desktop software, from the first commit to release.
           </motion.p>
 
           <motion.div className={styles.heroActions} {...fadeUp(0.4)}>
@@ -49,8 +45,8 @@ export default function Hero() {
             <a href="mailto:moojntariq@gmail.com" className={styles.btnSecondary}>Get in touch <span>↗</span></a>
           </motion.div>
 
-          <motion.div className={styles.sticker} {...fadeUp(0.5)} aria-label="Available to create something good">
-            <span>GOOD<br />IDEAS<br /><b>→</b> LIVE<br />HERE</span>
+          <motion.div className={styles.sticker} {...fadeUp(0.5)} aria-label="Lahore, Pakistan">
+            <span>BASED IN<br />LAHORE<br /><b>&rarr;</b><br />PAKISTAN</span>
           </motion.div>
           <motion.div className={styles.profileCard} {...fadeUp(0.55)}>
             <div className={styles.avatar}>M</div>
@@ -64,7 +60,7 @@ export default function Hero() {
         </div>
 
         <motion.footer className={styles.bottomline} {...fadeUp(0.68)}>
-          <span>DESIGN MINDED. ENGINEER BUILT.</span>
+          <span>DESIGN &amp; ENGINEERING</span>
           <span>REACT&nbsp; · &nbsp;NEXT.JS&nbsp; · &nbsp;TYPESCRIPT</span>
           <a href="#about">MORE ABOUT ME <span>↓</span></a>
         </motion.footer>

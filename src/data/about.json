@@ -1,14 +1,14 @@
 {
     "name": "Munees Tariq",
     "title": "Product Engineer Â· Full Stack",
-    "tagline": "I make ideas work beautifully",
+    "tagline": "Full-stack developer based in Lahore",
     "education": {
         "degree": "BSCS",
         "institution": "University of Engineering and Technology, Lahore",
         "graduationYear": "2027",
         "description": "Pursuing Bachelor of Science in Computer Science with focus on software engineering, web development, and database systems."
     },
-    "bio": "I am a product engineer from Lahore who turns complex ideas into clear, useful software. I work across the stack, shaping polished interfaces and dependable systems from first brief to launch.",
+    "bio": "I am a full-stack developer from Lahore. I build web apps and desktop software, working on the interface, backend and integrations. I am studying computer science at UET Lahore and take on freelance projects alongside my studies.",
     "skills": [
         {
             "name": "React.js",

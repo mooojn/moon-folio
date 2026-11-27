@@ -36,13 +36,11 @@ export default function About() {
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
         >
-          <span className={styles.sectionBadge}>About Me</span>
           <h2 className={styles.title}>
-            From first brief <br />
-            <span className={styles.titleGradient}>to shipped product</span>
+            About me
           </h2>
           <p className={styles.subtitle}>
-            Product thinking and full stack craft, grounded in building software people can use.
+            I work across frontend and backend, and stay involved through release.
           </p>
         </motion.div>
 
@@ -148,8 +146,7 @@ export default function About() {
           <div className={styles.skillsPanel}>
             <div className={styles.skillsHeader}>
               <div>
-                <span className={styles.skillsEyebrow}>The tools behind the work</span>
-                <h3 className={styles.skillsTitle}>A stack built to <span>ship.</span></h3>
+                <h3 className={styles.skillsTitle}>Tools I use</h3>
               </div>
               <div className={styles.skillsCount}><b>{String(skillsWithIcons.length).padStart(2, '0')}</b><span>CORE<br />TOOLS</span></div>
             </div>

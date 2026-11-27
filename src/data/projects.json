@@ -2,7 +2,7 @@
     {
         "category": "FinTech",
         "title": "Crypto Yard – Crypto Trading Website",
-        "description": "A real-time crypto trading platform with secure authentication and seamless frontend-backend integration.",
+        "description": "A crypto trading platform connected to third-party trading APIs, with user authentication and a React interface.",
         "metrics": [
             {
                 "name": "Latency Reduction",
@@ -36,7 +36,7 @@
     {
         "category": "Banking",
         "title": "Azure Bank – Bank Management System",
-        "description": "A complete banking management system built with modular C# architecture and SQL Server backend.",
+        "description": "A C# banking management app with a Windows Forms interface and SQL Server database.",
         "metrics": [
             {
                 "name": "Modularity",
@@ -69,7 +69,7 @@
     {
         "category": "Database Systems",
         "title": "Database Management System",
-        "description": "A custom DBMS built in C# with SQL-like query parsing, ACID compliance, and efficient data handling.",
+        "description": "A C# database system with SQL-like query parsing, transactions, indexing and backup tools.",
         "metrics": [
             {
                 "name": "Efficiency",
@@ -102,7 +102,7 @@
     {
         "category": "Events Services",
         "title": "PhotoBooth Desktop App for Events",
-        "description": "Developed a custom desktop PhotoBooth application for event use, focused on fast capture, brand customization, and instant guest sharing.",
+        "description": "A desktop photo booth app for events, with camera capture, branded layouts and QR code sharing.",
         "metrics": [
             {
                 "name": "Capture Flow Time",

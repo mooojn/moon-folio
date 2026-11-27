@@ -12,7 +12,7 @@ export default function Home() {
         {/* Primary Meta Tags */}
         <title>Munees Tariq | Product Engineer</title>
         <meta name="title" content="Munees Tariq | Product Engineer" />
-        <meta name="description" content="Product engineer crafting considered digital experiences with Next.js, React and Node.js." />
+        <meta name="description" content="Munees Tariq is a full-stack developer in Lahore, Pakistan. View his web, desktop and machine learning projects." />
         <meta name="keywords" content="Munees Tariq, Munees, Tariq, Full Stack Developer, Web Developer, React Developer, Next.js Developer, Node.js Developer, Frontend Developer, Backend Developer, SaaS Developer, API Developer, Shopify Developer, WordPress Developer, JavaScript Developer, TypeScript Developer, Portfolio, moojntariq, moon-folio, Software Engineer, Web App Developer, Pakistan Developer" />
         <meta name="author" content="Munees Tariq" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -24,13 +24,13 @@ export default function Home() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://moon-folio.vercel.app/" />
         <meta property="og:title" content="Munees Tariq | Product Engineer" />
-        <meta property="og:description" content="Product engineering from first brief to final release." />
+        <meta property="og:description" content="Web, desktop and machine learning projects by Munees Tariq, a developer based in Lahore." />
         <meta property="og:site_name" content="Munees Tariq Portfolio" />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Munees Tariq | Product Engineer" />
-        <meta name="twitter:description" content="Product engineering from first brief to final release." />
+        <meta name="twitter:description" content="Web, desktop and machine learning projects by Munees Tariq, a developer based in Lahore." />
         <meta name="twitter:creator" content="@muneesstariq" />
 
         {/* Theme */}
@@ -47,7 +47,7 @@ export default function Home() {
               "url": "https://moon-folio.vercel.app/",
               "email": "moojntariq@gmail.com",
               "jobTitle": "Product Engineer",
-              "description": "Product engineer building considered digital experiences.",
+              "description": "Full-stack developer based in Lahore, Pakistan, building web apps and desktop software.",
               "knowsAbout": ["Web Development", "React", "Next.js", "Node.js", "TypeScript", "JavaScript", "Shopify", "WordPress", "APIs", "SaaS"],
               "sameAs": ["https://github.com/mooojn", "https://linkedin.com/in/munees-tariq"]
             })
